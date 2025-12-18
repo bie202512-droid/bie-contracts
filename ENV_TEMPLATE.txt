@@ -1,0 +1,14 @@
+# BIE Contracts Environment Variables Template
+# Copy this file to .env and fill in your values
+
+# BIE Network RPC
+BIE_RPC_URL=http://localhost:8545
+
+# Deployer Private Key (DO NOT COMMIT REAL KEYS!)
+PRIVATE_KEY=your_private_key_here
+
+# BSC Scan API Key (for verification)
+BSCSCAN_API_KEY=your_api_key_here
+
+# Admin Address (for contract admin functions)
+ADMIN_ADDRESS=0xf0792Cf33A928f9Eb8E8607A2C99Dd1118Cd8D03
